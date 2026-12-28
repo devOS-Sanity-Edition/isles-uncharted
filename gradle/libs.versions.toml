@@ -1,0 +1,30 @@
+[versions]
+loom = "1.20.+"
+
+minecraft = "26.4.1"
+
+# https://fabricmc.net/develop
+fabric-loader = "0.20.1"
+fabric-api = "0.170.1+26.4.1"
+
+# dev env mods
+# https://modrinth.com/mod/sodium/versions?l=fabric
+sodium = "mc26.4-0.9.4-fabric"
+# https://modrinth.com/mod/modmenu/versions
+mod_menu = "22.0.0-rc.3"
+
+[libraries]
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+
+fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
+fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric-api" }
+
+sodium = { module = "maven.modrinth:sodium", version.ref = "sodium" }
+mod-menu = { module = "maven.modrinth:modmenu", version.ref = "mod_menu" }
+
+[bundles]
+fabric = ["fabric-loader", "fabric-api"]
+dev = [ "sodium", "mod-menu"]
+
+[plugins]
+loom = { id = "net.fabricmc.fabric-loom", version.ref = "loom" }

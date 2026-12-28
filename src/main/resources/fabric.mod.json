@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "modid",
+  "version": "${version}",
+  "name": "Example Mod",
+  "description": "This is an example description! Tell everyone what your mod is about!",
+  "authors": [
+    "Tropheus Jay"
+  ],
+  "contact": {
+    "sources": "https://github.com/TropheusJ/fabric-example-mod"
+  },
+  "license": "MIT",
+  "icon": "assets/modid/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.tropheusj.modid.ExampleMod"
+    ],
+    "client": [
+      "io.github.tropheusj.modid.client.ExampleModClient"
+    ]
+  },
+  "mixins": [
+    "modid.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "=${minecraft_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": ">=${fapi_version}"
+  }
+}

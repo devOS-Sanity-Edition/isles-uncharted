@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "id": "modid",
+  "id": "isles_uncharted",
   "version": "${version}",
-  "name": "Example Mod",
-  "description": "This is an example description! Tell everyone what your mod is about!",
+  "name": "Isles uncharted",
+  "description": "Heh. It's my Jarona!",
   "authors": [
-    "Tropheus Jay"
+    "devOS: Sanity Edition"
   ],
   "contact": {
-    "sources": "https://github.com/TropheusJ/fabric-example-mod"
+    "sources": "https://github.com/devOS-Sanity-Edition/isles-uncharted"
   },
-  "license": "MIT",
-  "icon": "assets/modid/icon.png",
+  "license": "ARR + Polyform Shield",
+  "icon": "assets/isles_uncharted/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
-      "io.github.tropheusj.modid.ExampleMod"
+      "one.devos.isles_uncharted.IslesUncharted"
     ],
     "client": [
-      "io.github.tropheusj.modid.client.ExampleModClient"
+      "one.devos.isles_uncharted.client.IslesUnchartedClient"
     ]
   },
   "mixins": [
-    "modid.mixins.json"
+    "isles_uncharted.mixins.json"
   ],
   "depends": {
     "minecraft": "=${minecraft_version}",

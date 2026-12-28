@@ -1,4 +1,4 @@
-rootProject.name = "modid"
+rootProject.name = "isles-uncharted"
 
 enableFeaturePreview("STABLE_CONFIGURATION_CACHE")
 

@@ -40,28 +40,12 @@ tasks.processResources {
 	}
 }
 
-tasks.test {
-    // we don't have unit tests, we have a test mod
-    failOnNoDiscoveredTests = false
-}
-
 loom {
     splitEnvironmentSourceSets()
 
 	runs {
-		register("testmodClient") {
-			client()
-			displayName = "Testmod Client"
-            sourceSet = sourceSets.test.name
-		}
-		register("testmodServer") {
-			server()
-			displayName = "Testmod Server"
-            sourceSet = sourceSets.test.name
-		}
 		register("gametest") {
 			server()
-            sourceSet = sourceSets.test.name
             generateRunConfig = false // this is meant for CI
             systemProperties.put("fabric-api.gametest", "true")
             systemProperties.put("fabric-api.gametest.report-file", "${layout.buildDirectory}/junit.xml")

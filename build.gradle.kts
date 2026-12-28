@@ -18,12 +18,17 @@ repositories {
         forRepositories(maven("https://api.modrinth.com/maven")).filter {
             includeGroup("maven.modrinth")
         }
+
+        forRepositories(maven("https://maven.nucleoid.xyz")).filter {
+            includeGroup("xyz.nucleoid")
+        }
     }
 }
 
 dependencies {
 	minecraft(libs.minecraft)
-    implementation(libs.bundles.fabric)
+    implementation(libs.bundles.dependencies)
+    include(libs.bundles.included)
     localRuntime(libs.bundles.dev)
 }
 

@@ -7,6 +7,8 @@ minecraft = "26.4.1"
 fabric-loader = "0.20.1"
 fabric-api = "0.170.1+26.4.1"
 
+fantasy = "0.8.5+26.4"
+
 # dev env mods
 # https://modrinth.com/mod/sodium/versions?l=fabric
 sodium = "mc26.4-0.9.4-fabric"
@@ -19,12 +21,15 @@ minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
 fabric-loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric-loader" }
 fabric-api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric-api" }
 
+fantasy = { module = "xyz.nucleoid:fantasy", version.ref = "fantasy" }
+
 sodium = { module = "maven.modrinth:sodium", version.ref = "sodium" }
 mod-menu = { module = "maven.modrinth:modmenu", version.ref = "mod_menu" }
 
 [bundles]
-fabric = ["fabric-loader", "fabric-api"]
-dev = [ "sodium", "mod-menu"]
+dependencies = [ "fabric-loader", "fabric-api", "fantasy" ]
+included = [ "fantasy" ]
+dev = [ "sodium", "mod-menu" ]
 
 [plugins]
 loom = { id = "net.fabricmc.fabric-loom", version.ref = "loom" }

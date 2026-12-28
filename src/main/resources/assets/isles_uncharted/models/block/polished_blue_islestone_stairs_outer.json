@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "isles_uncharted:block/polished_blue_islestone",
+    "side": "isles_uncharted:block/polished_blue_islestone",
+    "top": "isles_uncharted:block/polished_blue_islestone"
+  }
+}

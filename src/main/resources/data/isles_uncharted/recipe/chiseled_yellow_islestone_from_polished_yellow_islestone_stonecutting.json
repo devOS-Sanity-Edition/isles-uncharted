@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "isles_uncharted:polished_yellow_islestone",
+  "result": {
+    "id": "isles_uncharted:chiseled_yellow_islestone"
+  }
+}

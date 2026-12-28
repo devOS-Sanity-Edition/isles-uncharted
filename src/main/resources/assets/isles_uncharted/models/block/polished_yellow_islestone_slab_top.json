@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "isles_uncharted:block/polished_yellow_islestone",
+    "side": "isles_uncharted:block/polished_yellow_islestone_slab_side",
+    "top": "isles_uncharted:block/polished_yellow_islestone"
+  }
+}

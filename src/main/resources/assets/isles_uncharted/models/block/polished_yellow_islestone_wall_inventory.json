@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "isles_uncharted:block/polished_yellow_islestone"
+  }
+}

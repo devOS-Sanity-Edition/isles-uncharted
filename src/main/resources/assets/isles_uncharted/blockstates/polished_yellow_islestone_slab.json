@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "isles_uncharted:block/polished_yellow_islestone_slab"
+    },
+    "type=double": {
+      "model": "isles_uncharted:block/polished_yellow_islestone_slab_double"
+    },
+    "type=top": {
+      "model": "isles_uncharted:block/polished_yellow_islestone_slab_top"
+    }
+  }
+}

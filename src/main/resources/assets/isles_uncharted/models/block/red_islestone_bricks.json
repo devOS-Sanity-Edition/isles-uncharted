@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "isles_uncharted:block/red_islestone_bricks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "isles_uncharted:block/polished_blue_islestone",
+    "side": "isles_uncharted:block/polished_blue_islestone_slab_side"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "isles_uncharted:polished_blue_islestone",
+  "result": {
+    "id": "isles_uncharted:blue_islestone_brick_wall"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "isles_uncharted:polished_red_islestone_slab",
+                "state": {
+                  "type": "double"
+                }
+              },
+              "count": 2
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "isles_uncharted:polished_red_islestone_slab"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "isles_uncharted:blocks/polished_red_islestone_slab"
+}

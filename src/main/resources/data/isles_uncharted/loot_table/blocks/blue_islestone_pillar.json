@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "isles_uncharted:blue_islestone_pillar"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "isles_uncharted:blocks/blue_islestone_pillar"
+}

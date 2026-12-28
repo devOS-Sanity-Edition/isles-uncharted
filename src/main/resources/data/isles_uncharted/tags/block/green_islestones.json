@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "isles_uncharted:polished_green_islestone",
+    "isles_uncharted:polished_green_islestone_slab",
+    "isles_uncharted:polished_green_islestone_stairs",
+    "isles_uncharted:polished_green_islestone_wall",
+    "isles_uncharted:green_islestone_bricks",
+    "isles_uncharted:green_islestone_brick_slab",
+    "isles_uncharted:green_islestone_brick_stairs",
+    "isles_uncharted:green_islestone_brick_wall",
+    "isles_uncharted:chiseled_green_islestone",
+    "isles_uncharted:green_islestone_pillar"
+  ]
+}

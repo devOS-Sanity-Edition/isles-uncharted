@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "isles_uncharted:polished_red_islestone"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "isles_uncharted:red_islestone_pillar",
+      "isles_uncharted:red_islestone_pillar_from_polished_red_islestone_stonecutting",
+      "isles_uncharted:chiseled_red_islestone",
+      "isles_uncharted:chiseled_red_islestone_from_polished_red_islestone_stonecutting",
+
+      "isles_uncharted:polished_red_islestone_slab",
+      "isles_uncharted:polished_red_islestone_stairs",
+      "isles_uncharted:polished_red_islestone_wall",
+      "isles_uncharted:polished_red_islestone_slab_from_polished_red_islestone_stonecutting",
+      "isles_uncharted:polished_red_islestone_stairs_from_polished_red_islestone_stonecutting",
+      "isles_uncharted:polished_red_islestone_wall_from_polished_red_islestone_stonecutting",
+
+      "isles_uncharted:red_islestone_bricks",
+      "isles_uncharted:red_islestone_brick_slab",
+      "isles_uncharted:red_islestone_brick_stairs",
+      "isles_uncharted:red_islestone_brick_wall",
+      "isles_uncharted:red_islestone_bricks_from_polished_red_islestone_stonecutting",
+      "isles_uncharted:red_islestone_brick_slab_from_polished_red_islestone_stonecutting",
+      "isles_uncharted:red_islestone_brick_stairs_from_polished_red_islestone_stonecutting",
+      "isles_uncharted:red_islestone_brick_wall_from_polished_red_islestone_stonecutting",
+      "isles_uncharted:red_islestone_brick_slab_from_red_islestone_bricks_stonecutting",
+      "isles_uncharted:red_islestone_brick_stairs_from_red_islestone_bricks_stonecutting",
+      "isles_uncharted:red_islestone_brick_wall_from_red_islestone_bricks_stonecutting"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "isles_uncharted.itemGroup.isles_uncharted": "Isles Uncharted",
+
+  "item.isles_uncharted.item": "Item",
+
+  "block.isles_uncharted.polished_blue_islestone": "Polished Blue Islestone",
+  "block.isles_uncharted.polished_blue_islestone_slab": "Polished Blue Islestone Slab",
+  "block.isles_uncharted.polished_blue_islestone_stairs": "Polished Blue Islestone Stairs",
+  "block.isles_uncharted.polished_blue_islestone_wall": "Polished Blue Islestone Wall",
+  "block.isles_uncharted.blue_islestone_bricks": "Blue Islestone Bricks",
+  "block.isles_uncharted.blue_islestone_brick_slab": "Blue Islestone Brick Slab",
+  "block.isles_uncharted.blue_islestone_brick_stairs": "Blue Islestone Brick Stairs",
+  "block.isles_uncharted.blue_islestone_brick_wall": "Blue Islestone Brick Wall",
+  "block.isles_uncharted.chiseled_blue_islestone": "Chiseled Blue Islestone",
+  "block.isles_uncharted.blue_islestone_pillar": "Blue Islestone Pillar",
+
+  "block.isles_uncharted.polished_red_islestone": "Polished Blue Islestone",
+  "block.isles_uncharted.polished_red_islestone_slab": "Polished Blue Islestone Slab",
+  "block.isles_uncharted.polished_red_islestone_stairs": "Polished Blue Islestone Stairs",
+  "block.isles_uncharted.polished_red_islestone_wall": "Polished Blue Islestone Wall",
+  "block.isles_uncharted.red_islestone_bricks": "Blue Islestone Bricks",
+  "block.isles_uncharted.red_islestone_brick_slab": "Blue Islestone Brick Slab",
+  "block.isles_uncharted.red_islestone_brick_stairs": "Blue Islestone Brick Stairs",
+  "block.isles_uncharted.red_islestone_brick_wall": "Blue Islestone Brick Wall",
+  "block.isles_uncharted.chiseled_red_islestone": "Chiseled Blue Islestone",
+  "block.isles_uncharted.red_islestone_pillar": "Blue Islestone Pillar",
+
+  "block.isles_uncharted.polished_yellow_islestone": "Polished Blue Islestone",
+  "block.isles_uncharted.polished_yellow_islestone_slab": "Polished Blue Islestone Slab",
+  "block.isles_uncharted.polished_yellow_islestone_stairs": "Polished Blue Islestone Stairs",
+  "block.isles_uncharted.polished_yellow_islestone_wall": "Polished Blue Islestone Wall",
+  "block.isles_uncharted.yellow_islestone_bricks": "Blue Islestone Bricks",
+  "block.isles_uncharted.yellow_islestone_brick_slab": "Blue Islestone Brick Slab",
+  "block.isles_uncharted.yellow_islestone_brick_stairs": "Blue Islestone Brick Stairs",
+  "block.isles_uncharted.yellow_islestone_brick_wall": "Blue Islestone Brick Wall",
+  "block.isles_uncharted.chiseled_yellow_islestone": "Chiseled Blue Islestone",
+  "block.isles_uncharted.yellow_islestone_pillar": "Blue Islestone Pillar",
+
+  "block.isles_uncharted.polished_green_islestone": "Polished Blue Islestone",
+  "block.isles_uncharted.polished_green_islestone_slab": "Polished Blue Islestone Slab",
+  "block.isles_uncharted.polished_green_islestone_stairs": "Polished Blue Islestone Stairs",
+  "block.isles_uncharted.polished_green_islestone_wall": "Polished Blue Islestone Wall",
+  "block.isles_uncharted.green_islestone_bricks": "Blue Islestone Bricks",
+  "block.isles_uncharted.green_islestone_brick_slab": "Blue Islestone Brick Slab",
+  "block.isles_uncharted.green_islestone_brick_stairs": "Blue Islestone Brick Stairs",
+  "block.isles_uncharted.green_islestone_brick_wall": "Blue Islestone Brick Wall",
+  "block.isles_uncharted.chiseled_green_islestone": "Chiseled Blue Islestone",
+  "block.isles_uncharted.green_islestone_pillar": "Blue Islestone Pillar",
+
+  "entity.isles_uncharted.inhabitant": "Gerald"
+}

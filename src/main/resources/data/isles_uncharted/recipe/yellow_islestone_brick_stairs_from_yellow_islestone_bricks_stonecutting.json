@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "isles_uncharted:yellow_islestone_bricks",
+  "result": {
+    "id": "isles_uncharted:yellow_islestone_brick_stairs"
+  }
+}

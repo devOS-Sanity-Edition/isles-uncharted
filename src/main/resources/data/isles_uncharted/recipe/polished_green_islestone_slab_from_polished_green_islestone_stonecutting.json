@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "isles_uncharted:polished_green_islestone",
+  "result": {
+    "count": 2,
+    "id": "isles_uncharted:polished_green_islestone_slab"
+  }
+}

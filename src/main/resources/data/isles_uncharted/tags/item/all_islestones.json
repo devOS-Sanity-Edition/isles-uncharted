@@ -1,0 +1,48 @@
+{
+  "replace": false,
+  "values": [
+    "isles_uncharted:polished_blue_islestone",
+    "isles_uncharted:polished_blue_islestone_slab",
+    "isles_uncharted:polished_blue_islestone_stairs",
+    "isles_uncharted:polished_blue_islestone_wall",
+    "isles_uncharted:blue_islestone_bricks",
+    "isles_uncharted:blue_islestone_brick_slab",
+    "isles_uncharted:blue_islestone_brick_stairs",
+    "isles_uncharted:blue_islestone_brick_wall",
+    "isles_uncharted:chiseled_blue_islestone",
+    "isles_uncharted:blue_islestone_pillar",
+
+    "isles_uncharted:polished_red_islestone",
+    "isles_uncharted:polished_red_islestone_slab",
+    "isles_uncharted:polished_red_islestone_stairs",
+    "isles_uncharted:polished_red_islestone_wall",
+    "isles_uncharted:red_islestone_bricks",
+    "isles_uncharted:red_islestone_brick_slab",
+    "isles_uncharted:red_islestone_brick_stairs",
+    "isles_uncharted:red_islestone_brick_wall",
+    "isles_uncharted:chiseled_red_islestone",
+    "isles_uncharted:red_islestone_pillar",
+
+    "isles_uncharted:polished_green_islestone",
+    "isles_uncharted:polished_green_islestone_slab",
+    "isles_uncharted:polished_green_islestone_stairs",
+    "isles_uncharted:polished_green_islestone_wall",
+    "isles_uncharted:green_islestone_bricks",
+    "isles_uncharted:green_islestone_brick_slab",
+    "isles_uncharted:green_islestone_brick_stairs",
+    "isles_uncharted:green_islestone_brick_wall",
+    "isles_uncharted:chiseled_green_islestone",
+    "isles_uncharted:green_islestone_pillar",
+
+    "isles_uncharted:polished_yellow_islestone",
+    "isles_uncharted:polished_yellow_islestone_slab",
+    "isles_uncharted:polished_yellow_islestone_stairs",
+    "isles_uncharted:polished_yellow_islestone_wall",
+    "isles_uncharted:yellow_islestone_bricks",
+    "isles_uncharted:yellow_islestone_brick_slab",
+    "isles_uncharted:yellow_islestone_brick_stairs",
+    "isles_uncharted:yellow_islestone_brick_wall",
+    "isles_uncharted:chiseled_yellow_islestone",
+    "isles_uncharted:yellow_islestone_pillar"
+  ]
+}

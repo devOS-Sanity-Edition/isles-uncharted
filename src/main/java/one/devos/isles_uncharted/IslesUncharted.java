@@ -3,6 +3,8 @@ package one.devos.isles_uncharted;
 import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
+import one.devos.isles_uncharted.block.IslesUnchartedBlocks;
+import one.devos.isles_uncharted.block.entity.IslesUnchartedBlockEntities;
 import one.devos.isles_uncharted.registry.IslesUnchartedRegistries;
 
 import org.slf4j.Logger;
@@ -15,6 +17,8 @@ public final class IslesUncharted implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		IslesUnchartedRegistries.init();
+		IslesUnchartedBlocks.init();
+		IslesUnchartedBlockEntities.init();
 	}
 
 	public static Identifier id(String path) {
